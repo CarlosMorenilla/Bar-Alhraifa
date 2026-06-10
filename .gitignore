@@ -1,0 +1,11 @@
+# Archivos temporales de mcp
+mcp_resp*.txt
+mcp_response.txt
+stdout_output.txt
+
+# Archivos del sistema opencode
+opencode.json
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
